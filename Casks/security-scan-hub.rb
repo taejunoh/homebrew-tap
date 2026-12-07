@@ -10,6 +10,8 @@ cask "security-scan-hub" do
   desc "Scan projects with multiple security tools"
   homepage "https://github.com/taejunoh/security-scan-hub"
 
+  disable! date: "2026-12-06", because: "is temporarily unavailable during a desktop licensing review"
+
   depends_on macos: :ventura
 
   app "Security Scan Hub.app"
