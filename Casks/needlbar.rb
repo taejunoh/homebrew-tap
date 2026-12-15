@@ -1,6 +1,6 @@
 cask "needlbar" do
-  version "0.3.16"
-  sha256 "e85c0f51ab9a22c32ddf056d0bc30470de14e9f5372d88a6cbc3db3633fddbc7"
+  version "0.3.17"
+  sha256 "8599da5fe431b02d583ddfc4f9f7bf97b803d6284842d0b14962c5e25e4e5d0a"
 
   url "https://github.com/taejunoh/needlbar/releases/download/v#{version}/Needlbar-macos-arm64.zip"
   name "Needlbar"
